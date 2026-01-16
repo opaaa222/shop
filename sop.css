@@ -1,0 +1,39 @@
+body{ background-color: rgb(255, 251, 251);
+margin: 0%;
+padding: 0%;
+}
+h1{color: rgb(217, 11, 11);
+font-style: italic;
+text-align: center;
+text-shadow: rgb(234, 0, 0);
+font-weight: 700;}
+
+.shirt{
+justify-content: center;
+align-items: center;
+display: flex;
+flex-wrap: wrap;
+padding: 25px 0;
+
+}
+.sop{background-color: aqua;
+width: 25%;
+border-radius: 20px;
+text-align: center;
+margin: 15px; ; 
+} 
+.sop img{
+ 
+
+  width: 250px;          
+  height: 250px;        
+  object-fit: cover;    
+  border-radius: 15px;  
+  display: block;
+  margin: 0 auto;       
+}
+.sop p{color: crimson;
+text-shadow: 3px royalblue;
+font-size: 15px;
+}
+
